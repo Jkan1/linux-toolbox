@@ -19,6 +19,8 @@
   * sudo su - `<username>` (Login shell, loads `<username>` home directory profile ENV and configs)
   * sudo service `<service>` start|stop|restart|reload|status 
   * sudo systemctl enable|status `<service>`
+  * ps -ef | grep `<service>`
+  * ps aux | grep `<service>`
   * cmd >> file.txt 2>&1
 	* `>>` file.txt : Open file.txt in append mode and redirect stdout there.
 	* `2>&1` : Redirect stderr to "where stdout is currently going". In this case, that is a file opened in append mode.
