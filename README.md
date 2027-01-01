@@ -1,4 +1,4 @@
-# shell-scripts
+# linux-toolbox
 
 * Linux Shell Commands
 
